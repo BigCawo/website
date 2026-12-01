@@ -155,14 +155,14 @@ function loadIllustrations(){
       illusCanvas.appendChild(illus)
       illusCanvasPhone = illusCanvas.cloneNode(true)
       
-      //(computer)
-      if (height_test[0] > height_test[1]) {
-        console.log( "height left :", height_test[0], "\nheight right :", height_test[1], "\nappend", illusSections[y][i].name ,"at right")
+      //(computer) height_test[0] > height_test[1]
+      if (i % 2) {
+        //console.log( "height left :", height_test[0], "\nheight right :", height_test[1], "\nappend", illusSections[y][i].name ,"at right")
         document.getElementsByClassName("imgRight")[y].appendChild(illusCanvas)
         side = 1
       }
       else{
-        console.log( "height left :", height_test[0], "\nheight right :", height_test[1], "\nappend", illusSections[y][i].name ,"at left")
+        //console.log( "height left :", height_test[0], "\nheight right :", height_test[1], "\nappend", illusSections[y][i].name ,"at left")
         document.getElementsByClassName("imgLeft")[y].appendChild(illusCanvas)
         side = 0
       }

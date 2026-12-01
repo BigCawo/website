@@ -1,6 +1,36 @@
 let illusTypes = ["architecture","vaisseau","paysage","corps", "nature","objet","machine","bete","interieur","X"]
 let illusList =[
 {
+    name :"le maitre des rues",
+    src : "2026_08_08_maitre-des-rues-de-la-ville-noire.jpg",
+    type : [0,"architecture","bete"],
+},
+{
+    name :"ville imaginaire",
+    src : "2026_04_09_ville-imaginaire.jpg",
+    type : [0,"architecture","paysage"],
+},
+{
+    name :"la charge",
+    src : "2026_03_16_lqchqrge.jpg",
+    type : [0,"architecture","bete"],
+},
+{
+    name :"maisons perchées",
+    src : "2026_02_16_maisons-perchees.jpg",
+    type : [0,"architecture","paysage"],
+},
+{
+    name :"la serre de gaëlle",
+    src : "2026_05_02_-01_serre-maman.jpg",
+    type : [1,"architecture","interieur", "objet"],
+},
+{
+    name :"robot posé",
+    src : "2026_06_12_robot-poseoo.jpg",
+    type : [0,"corps","machine"],
+},
+{
     name :"le maitre des toits",
     src : "2025_12_maitre-des-toitsLQ.jpg",
     type : [0,"architecture","bete"],
