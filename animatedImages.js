@@ -2,12 +2,17 @@ const animatedImage = document.querySelectorAll('[animation]')
 let animState = 1
 
 setInterval(function(){imageAnim(animatedImage,animState)},200  )
-    
+let test = 0
 function imageAnim(animatedImage){
 
     for(let i = 0 ; i < animatedImage.length; i++){
         let animName = animatedImage[i].getAttribute("animation")
-        animatedImage[i].style.backgroundImage = "url(/assets/animated/"+animName+"-0"+animState+".png"
+        animatedImage[i].style.backgroundImage = "url(/assets/animated/"+animName+"-0"+animState+".png)"
+        // let wallpaper = document.getElementById("papierPeint")
+        // if ( wallpaper.style.backgroundImage = "none"){
+        //     loadWallpaper()
+        //     test = 1
+        // }
     }
     if(animState == 1){animState = 2}
     else animState = 1
@@ -28,24 +33,25 @@ function imageAnim(animatedImage){
 //     }
 //     )
 // }
-
+loadWallpaper()
 //#region random wallpaper
-let wallpaperNbr = 3;
-let wallpaper = document.getElementById("papierPeint")
-if (wallpaper != null){ 
+function loadWallpaper(){
+    let wallpaperNbr = 3;
+    let wallpaper = document.getElementById("papierPeint")
+    if (wallpaper != null){ 
 
-    let imgSrc = "/assets/animated/homeBackground-0"+(Math.floor(Math.random() * wallpaperNbr)+1)+".png"
+        let imgSrc = "/assets/animated/homeBackground-0"+(Math.floor(Math.random() * wallpaperNbr)+1)+".png"
 
-    //get wallpaper dimensions
-    let image = new Image();
-    image.src = imgSrc;
-    image.onload = function () {
-    let width = image.width
-    // console.log(width)
-    wallpaper.style.backgroundImage = "url("+imgSrc+") "
-    wallpaper.style.backgroundSize = "calc(var(--scaleRatio)*"+50*width/1148+"vmin)"
+        //get wallpaper dimensions
+        let image = new Image();
+        image.src = imgSrc;
+        image.onload = function () {
+        let width = image.width
+        // console.log(width)
+        wallpaper.style.backgroundImage = "url("+imgSrc+")"
+        wallpaper.style.backgroundSize = "calc(var(--scaleRatio)*"+50*width/1148+"vmin)"
+    }
 }
-
 
 }
 //#endregion

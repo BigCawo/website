@@ -4,9 +4,9 @@ let Mq900 = window.matchMedia("(max-width: 900px)")
 
 let arrayServices = ["designObjet","designMultimedia","Illustration","mediationGraphique","home"]
 
-if (sessionStorage.getItem("explored") == 1){
-    document.body.style.animation = "none"
- }
+// if (sessionStorage.getItem("explored") == 1){
+//     document.body.style.animation = "none"
+//  }
 if(performance.navigation.type == 2){
     location.reload(true);
  }
